@@ -197,7 +197,7 @@ This project is open source under the [MIT License](LICENSE).
 ---
 
 <p align="center">
-  <sub>Built with ❤️ using Kotlin & Jetpack Compose</sub>
+  <sub>Built while mass-hangover, mass-yelling at AI for generating nonsense code,<br/>mass-caffeinating, and mass-refusing to use brain cells.<br/><br/>☕ Liters of coffee mass-consumed • 🤖 AI mass-blamed for everything • 🧠 Zero brain cells mass-harmed (none were used)</sub>
 </p>
 
 <p align="center">
