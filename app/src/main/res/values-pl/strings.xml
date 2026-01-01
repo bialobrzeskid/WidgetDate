@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">WidgetDate</string>
+    
+    <!-- Main Screen -->
+    <string name="daily_reflection_title">Codzienna Refleksja</string>
+    <string name="streak_label">Seria</string>
+    <string name="streak_days_suffix">Dni Serii</string>
+    <string name="settings_title">Ustawienia</string>
+    <string name="year_overview_suffix">Siatka Produktywności</string>
+    <string name="days_left_suffix">dni do końca</string>
+    <string name="tap_to_view_details">Dotknij dnia, aby zobaczyć szczegóły</string>
+    <string name="daily_check_in_title">Codzienne Zameldowanie</string>
+    <string name="effort_question">Dzisiejsza Produktywność</string>
+    <string name="notes_label">Notatki</string>
+    <string name="notes_placeholder">Co dzisiaj osiągnąłeś?</string>
+    <string name="save_entry_button">Zapisz Wpis</string>
+    <string name="update_entry_button">Zaktualizuj Wpis</string>
+    <string name="entry_saved_title">Dzisiejszy wpis zapisany!</string>
+    <string name="productivity_label">Produktywność</string>
+    <string name="cleaned_room_label">Posprzątany pokój</string>
+    <string name="exercised_label">Trening</string>
+    <string name="edit_entry_desc">Edytuj Wpis</string>
+    <string name="close_button">Zamknij</string>
+    <string name="no_notes">Brak notatek.</string>
+    <string name="settings_desc">Ustawienia</string>
+    <string name="streak_desc">Seria</string>
+    
+    <!-- Settings Screen -->
+    <string name="settings_back_desc">Wróć</string>
+    <string name="general_section_title">Ogólne</string>
+    <string name="language_section_title">Język</string>
+    <string name="language_english">English</string>
+    <string name="language_polish">Polski</string>
+    <string name="language_system">Domyślny Systemowy</string>
+    <string name="appearance_section_title">Wygląd</string>
+    <string name="colored_grid_title">Kolory Produktywności</string>
+    <string name="colored_grid_subtitle">Użyj skali Czerwony-Zielony</string>
+    <string name="theme_title">Motyw</string>
+    <string name="theme_subtitle">Wybierz motyw kolorystyczny</string>
+    <string name="theme_system">Domyślny Systemowy</string>
+    <string name="theme_light">Jasny</string>
+    <string name="theme_dark">Ciemny</string>
+    <string name="habits_section_title">Nawyki</string>
+    <string name="manage_habits_title">Zarządzaj Nawykami</string>
+    <string name="manage_habits_subtitle">Dodaj lub usuń codzienne nawyki</string>
+    <string name="manage_habits_dialog_title">Zarządzaj Nawykami</string>
+    <string name="new_habit_label">Nowy Nawyk</string>
+    <string name="add_habit_desc">Dodaj</string>
+    <string name="delete_habit_desc">Usuń</string>
+    <string name="notifications_section_title">Powiadomienia</string>
+    <string name="morning_motivation_title">Poranna Motywacja</string>
+    <string name="morning_motivation_subtitle">Rozpocznij dzień cytatem</string>
+    <string name="evening_reflection_title">Wieczorna Refleksja</string>
+    <string name="evening_reflection_subtitle">Przypomnienie o wpisie</string>
+    <string name="time_format_label">Czas: %1$s</string>
+    
+    <!-- Widget Configuration -->
+    <string name="widget_config_title">Dostosuj Widget</string>
+    <string name="widget_background_title">Tło</string>
+    <string name="widget_background_subtitle">Wybierz tło</string>
+    <string name="widget_accent_title">Kolor Akcentu (Wypełnione Kropki)</string>
+    <string name="widget_accent_subtitle">Kolor paska postępu</string>
+    <string name="widget_text_color_title">Kolor Tekstu</string>
+    <string name="widget_text_color_subtitle">Główny kolor tekstu (dostosowuje się do tła)</string>
+    <string name="widget_style_title">Styl</string>
+    <string name="widget_dot_shape_label">Kształt Kropki</string>
+    <string name="widget_display_title">Wyświetlanie</string>
+    <string name="widget_show_year">Pokaż Rok</string>
+    <string name="widget_show_days_left">Pokaż Pozostałe Dni</string>
+    <string name="widget_show_percentage">Pokaż Procenty</string>
+    <string name="widget_custom_label_title">Własna Etykieta</string>
+    <string name="widget_custom_label_subtitle">Przyrostek licznika dni</string>
+    <string name="widget_custom_label_placeholder">dni do końca</string>
+    <string name="widget_save_button">Zapisz Widget</string>
+    <string name="widget_label_year_progress">Postęp Roku</string>
+    <string name="loading_text">Ładowanie...</string>
+</resources>

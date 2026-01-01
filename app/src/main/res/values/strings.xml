@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">WidgetDate</string>
+    
+    <!-- Main Screen -->
+    <string name="daily_reflection_title">Daily Reflection</string>
+    <string name="streak_label">Streak</string>
+    <string name="streak_days_suffix">Day Streak</string>
+    <string name="settings_title">Settings</string>
+    <string name="year_overview_suffix">Productivity Grid</string>
+    <string name="days_left_suffix">days left</string>
+    <string name="tap_to_view_details">Tap on a colored day to view details</string>
+    <string name="daily_check_in_title">Daily Check-in</string>
+    <string name="effort_question">Today\'s Productivity</string>
+    <string name="notes_label">Notes</string>
+    <string name="notes_placeholder">What did you accomplish today?</string>
+    <string name="save_entry_button">Save Entry</string>
+    <string name="update_entry_button">Update Entry</string>
+    <string name="entry_saved_title">Today\'s Entry Saved!</string>
+    <string name="productivity_label">Productivity</string>
+    <string name="cleaned_room_label">Cleaned Room</string>
+    <string name="exercised_label">Exercised</string>
+    <string name="edit_entry_desc">Edit Entry</string>
+    <string name="close_button">Close</string>
+    <string name="no_notes">No notes added.</string>
+    <string name="settings_desc">Settings</string>
+    <string name="streak_desc">Streak</string>
+    
+    <!-- Settings Screen -->
+    <string name="settings_back_desc">Back</string>
+    <string name="general_section_title">General</string>
+    <string name="language_section_title">Language</string>
+    <string name="language_english">English</string>
+    <string name="language_polish">Polski</string>
+    <string name="language_system">System Default</string>
+    <string name="appearance_section_title">Appearance</string>
+    <string name="colored_grid_title">Productivity Colors</string>
+    <string name="colored_grid_subtitle">Use Red-Green scale for productivity grid</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_subtitle">Choose app color theme</string>
+    <string name="theme_system">System Default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="habits_section_title">Habits</string>
+    <string name="manage_habits_title">Manage Habits</string>
+    <string name="manage_habits_subtitle">Add or remove daily habits</string>
+    <string name="manage_habits_dialog_title">Manage Habits</string>
+    <string name="new_habit_label">New Habit</string>
+    <string name="add_habit_desc">Add</string>
+    <string name="delete_habit_desc">Delete</string>
+    <string name="notifications_section_title">Notifications</string>
+    <string name="morning_motivation_title">Morning Motivation</string>
+    <string name="morning_motivation_subtitle">Start your day with a quote</string>
+    <string name="evening_reflection_title">Evening Reflection</string>
+    <string name="evening_reflection_subtitle">Reminder to log your day</string>
+    <string name="time_format_label">Time: %1$s</string>
+    
+    <!-- Widget Configuration -->
+    <string name="widget_config_title">Customize Widget</string>
+    <string name="widget_background_title">Background</string>
+    <string name="widget_background_subtitle">Choose a background</string>
+    <string name="widget_accent_title">Accent Color (Filled Dots)</string>
+    <string name="widget_accent_subtitle">Progress indicator color</string>
+    <string name="widget_text_color_title">Text Color</string>
+    <string name="widget_text_color_subtitle">Main text color (auto-adapts to background)</string>
+    <string name="widget_style_title">Style</string>
+    <string name="widget_dot_shape_label">Dot Shape</string>
+    <string name="widget_display_title">Display</string>
+    <string name="widget_show_year">Show Year</string>
+    <string name="widget_show_days_left">Show Days Left</string>
+    <string name="widget_show_percentage">Show Percentage</string>
+    <string name="widget_custom_label_title">Custom Label</string>
+    <string name="widget_custom_label_subtitle">Days counter suffix</string>
+    <string name="widget_custom_label_placeholder">days left</string>
+    <string name="widget_save_button">Save Widget</string>
+    <string name="widget_label_year_progress">Year Progress</string>
+    <string name="loading_text">Loading...</string>
+</resources>
